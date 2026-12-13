@@ -1,0 +1,11 @@
+# Python 3.12
+# External prerequisite: JDK 21 (JAVA_HOME must point to the JDK; javac is required on Windows)
+
+pyspark==4.3.0
+xgboost>=2.1.0,<4.0
+numpy>=1.26,<3.0
+pandas>=2.2,<3.0
+matplotlib>=3.8,<4.0
+ipython>=8.20,<10
+ipykernel>=6.29,<7
+jupyterlab>=4.2,<5
