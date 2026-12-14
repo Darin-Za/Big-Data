@@ -204,4 +204,4 @@ Explain these tabs during the demonstration:
 - **SQL / DataFrame:** query execution status and duration.
 - **Structured Streaming:** active queries, batch progress and input/processing rates.
 
-Capture screenshots before stopping each Spark application. The UI becomes unavailable after that application stops. Screenshots in `docs/spark-ui/` are point-in-time evidence and should not be described as live metrics.
+Capture screenshots before stopping each Spark application. The UI becomes unavailable after that application stops. Screenshots in `spark-ui/` are point-in-time evidence and should not be described as live metrics.
