@@ -158,7 +158,7 @@ The model artifact is generated under `models/`. The streaming notebook loads an
 
 ## Structured Streaming
 
-The source dataset is historical. The project simulates incoming events by publishing chronological CSV files as micro-batches to a Spark file stream. This is **simulated real-time processing**, not a live sensor feed or Kafka integration.
+The source dataset is historical. The project simulates incoming events by publishing chronological CSV files as micro-batches to a Spark file stream. This is **simulated real-time processing**.
 
 The recorded completed run processed:
 
@@ -205,22 +205,3 @@ Explain these tabs during the demonstration:
 - **Structured Streaming:** active queries, batch progress and input/processing rates.
 
 Capture screenshots before stopping each Spark application. The UI becomes unavailable after that application stops. Screenshots in `docs/spark-ui/` are point-in-time evidence and should not be described as live metrics.
-
-## Important notes for a clean GitHub submission
-
-- Do not commit `archive (16).zip`, `data/raw/air_quality.csv`, or `data/processed/cleaned_air_quality.csv`.
-- Do not commit generated model files, streaming checkpoints, temporary micro-batch files or full output directories unless explicitly requested by the instructor.
-- Keep `docs/spark-ui/` screenshots, all four notebooks, `README.md`, `requirements.txt` and `.gitignore`.
-- The `.gitkeep` files preserve empty output/data/model folders in Git; generated content remains ignored.
-- Ensure all three team members can explain the complete workflow, including how the batch-trained model is reused in streaming.
-
-## Team participation
-
-All three team members should understand and be able to explain the entire pipeline:
-
-1. Data profiling, cleaning and quality checks.
-2. Spark SQL batch analysis.
-3. ML feature preparation, model training, tuning and evaluation.
-4. Structured Streaming micro-batches and model inference.
-5. Pipeline validation and Spark UI monitoring.
-
